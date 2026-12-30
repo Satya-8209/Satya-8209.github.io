@@ -1,0 +1,321 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Anirudh Parsi | CSE (AI &amp; ML) Engineering Portfolio</title>
+  <meta name="description" content="1st-year Computer Science & Engineering (AI & ML) student portfolio." />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&family=JetBrains+Mono:wght@400;500&display=swap" rel="stylesheet" />
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <!-- Background subtle grid & glow -->
+  <div class="bg-grid" aria-hidden="true"></div>
+  <div class="bg-glow" aria-hidden="true"></div>
+
+  <!-- Navigation -->
+  <header class="navbar">
+    <div class="container nav-inner">
+      <a href="#top" class="logo">
+        <span class="logo-bracket">&lt;</span>Anirudh<span class="logo-bracket">/&gt;</span>
+      </a>
+
+      <button class="nav-toggle" id="navToggle" aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
+      </button>
+
+      <nav class="nav-links" id="navLinks">
+        <a href="#about">About</a>
+        <a href="#skills">Skills</a>
+        <a href="#projects">Projects</a>
+        <a href="#education">Education</a>
+        <a href="#contact" class="nav-cta">Contact</a>
+      </nav>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero Section -->
+    <section class="hero container">
+      <div class="hero-badge">
+        <span class="status-dot"></span>
+        <span>1st Year B.Tech CSE (AI &amp; ML) &bull; Open to Learning &amp; Collaborations</span>
+      </div>
+
+      <h1 class="hero-title">
+        Hi, I'm <span class="gradient-text">Anirudh Parsi</span>.<br />
+        Building my foundation in <span class="mono-highlight">C</span> &amp; <span class="mono-highlight">AI/ML</span>.
+      </h1>
+
+      <p class="hero-subtitle">
+        I am a first-year Computer Science &amp; Engineering student specializing in Artificial Intelligence &amp; Machine Learning.
+        Currently sharpening my core programming skills in C, problem-solving, and web fundamentals while exploring how intelligent systems work.
+      </p>
+
+      <div class="hero-actions">
+        <a href="#projects" class="btn btn-primary">View My Projects</a>
+        <a href="#contact" class="btn btn-secondary">Get in Touch</a>
+        <a href="https://github.com/Satya-8209" target="_blank" rel="noopener noreferrer" class="btn btn-ghost">
+          GitHub &rarr;
+        </a>
+      </div>
+
+      <!-- Quick terminal-style intro card -->
+      <div class="terminal-card">
+        <div class="terminal-header">
+          <span class="dot red"></span>
+          <span class="dot yellow"></span>
+          <span class="dot green"></span>
+          <span class="terminal-title">student_profile.c</span>
+        </div>
+        <pre class="terminal-body"><code><span class="kw">#include</span> <span class="str">&lt;stdio.h&gt;</span>
+
+<span class="kw">int</span> <span class="fn">main</span>(<span class="kw">void</span>) {
+    <span class="kw">char</span> *name = <span class="str">"Anirudh Parsi"</span>;
+    <span class="kw">char</span> *branch = <span class="str">"CSE (AI &amp; ML) - 1st Year"</span>;
+    <span class="kw">char</span> *learning_now = <span class="str">"C Programming, DSA Basics, Python"</span>;
+    <span class="fn">printf</span>(<span class="str">"Ready to build &amp; learn!\n"</span>);
+    <span class="kw">return</span> <span class="num">0</span>;
+}</code></pre>
+      </div>
+    </section>
+
+    <!-- About Section -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <span class="section-tag">01 // ABOUT ME</span>
+        <h2>Starting Strong in Engineering</h2>
+      </div>
+      <div class="about-grid">
+        <div class="about-text card">
+          <p>
+            I'm a first-year undergraduate pursuing <strong>Computer Science &amp; Engineering (AI &amp; ML)</strong> at
+            <strong>Keshav Memorial Institute of Technology (KMIT)</strong>.
+          </p>
+          <p>
+            Right now, my focus is mastering programming fundamentals with <strong>C</strong>—understanding memory, loops,
+            functions, arrays, and structured problem solving—before diving deeper into Data Structures, Python, and Machine Learning.
+          </p>
+          <p>
+            I believe great engineers are built by writing real code, breaking things, debugging, and documenting what they learn along the way.
+          </p>
+        </div>
+        <div class="about-highlights card">
+          <h3>Current Focus</h3>
+          <ul class="focus-list">
+            <li>
+              <span class="focus-icon">&gt;_</span>
+              <div>
+                <strong>Core Programming in C</strong>
+                <p>Control flow, functions, pointers, arrays, and file handling.</p>
+              </div>
+            </li>
+            <li>
+              <span class="focus-icon">{ }</span>
+              <div>
+                <strong>Problem Solving &amp; Logic</strong>
+                <p>Practicing beginner coding problems and algorithmic thinking.</p>
+              </div>
+            </li>
+            <li>
+              <span class="focus-icon">AI</span>
+              <div>
+                <strong>AI &amp; ML Roadmap</strong>
+                <p>Preparing math foundations (Linear Algebra, Calculus) &amp; Python next.</p>
+              </div>
+            </li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- Skills Section -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <span class="section-tag">02 // SKILLS &amp; ROADMAP</span>
+        <h2>What I Know &amp; What's Next</h2>
+      </div>
+
+      <div class="skills-grid">
+        <div class="card skill-card">
+          <div class="skill-badge active">Current</div>
+          <h3>Programming Languages</h3>
+          <div class="tag-list">
+            <span class="tag">C Language</span>
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">Basic JavaScript</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <div class="skill-badge active">Tools</div>
+          <h3>Developer Tools</h3>
+          <div class="tag-list">
+            <span class="tag">VS Code</span>
+            <span class="tag">GCC Compiler</span>
+            <span class="tag">Git &amp; GitHub</span>
+            <span class="tag">Terminal / CLI</span>
+          </div>
+        </div>
+
+        <div class="card skill-card">
+          <div class="skill-badge learning">Learning Next</div>
+          <h3>Upcoming AI/ML Stack</h3>
+          <div class="tag-list">
+            <span class="tag muted">Python</span>
+            <span class="tag muted">Data Structures</span>
+            <span class="tag muted">NumPy &amp; Pandas</span>
+            <span class="tag muted">Machine Learning</span>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects Section -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <span class="section-tag">03 // PROJECTS</span>
+        <h2>Featured Work</h2>
+        <p class="section-desc">
+          Starter &amp; academic projects. Replace these templates with your own C programs and mini-builds as you complete them.
+        </p>
+      </div>
+
+      <!-- Filter buttons -->
+      <div class="filter-bar" role="tablist" aria-label="Filter projects">
+        <button class="filter-btn active" data-filter="all">All</button>
+        <button class="filter-btn" data-filter="c">C Language</button>
+        <button class="filter-btn" data-filter="web">Web</button>
+      </div>
+
+      <div class="projects-grid" id="projectsGrid">
+        <!-- Project 1 -->
+        <article class="card project-card" data-category="c">
+          <div class="project-top">
+            <span class="project-type">C Console App</span>
+            <a href="https://github.com/Satya-8209" target="_blank" rel="noopener noreferrer" class="project-link">Code &nearr;</a>
+          </div>
+          <h3>Student Record Management System</h3>
+          <p>
+            A menu-driven CLI application in C to add, search, update, and store student grades using structures and file handling.
+          </p>
+          <ul class="project-points">
+            <li>Used <code>struct</code> arrays and binary/text file I/O</li>
+            <li>Implemented input validation and search by roll number</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">C</span>
+            <span class="tag">Structs</span>
+            <span class="tag">File I/O</span>
+          </div>
+        </article>
+
+        <!-- Project 2 -->
+        <article class="card project-card" data-category="c">
+          <div class="project-top">
+            <span class="project-type">C Mini-Project</span>
+            <a href="https://github.com/Satya-8209" target="_blank" rel="noopener noreferrer" class="project-link">Code &nearr;</a>
+          </div>
+          <h3>Scientific CLI Calculator &amp; Unit Converter</h3>
+          <p>
+            Modular command-line calculator supporting arithmetic, powers, factorials, and temperature/unit conversions.
+          </p>
+          <ul class="project-points">
+            <li>Organized logic into reusable C functions</li>
+            <li>Handled division-by-zero and invalid menu choices</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">C</span>
+            <span class="tag">Functions</span>
+            <span class="tag">math.h</span>
+          </div>
+        </article>
+
+        <!-- Project 3 -->
+        <article class="card project-card" data-category="web">
+          <div class="project-top">
+            <span class="project-type">Web Portfolio</span>
+            <a href="#top" class="project-link">Live &nearr;</a>
+          </div>
+          <h3>Personal Engineering Portfolio</h3>
+          <p>
+            Responsive dark-themed portfolio built with semantic HTML, modern CSS, and vanilla JavaScript to document my B.Tech journey.
+          </p>
+          <ul class="project-points">
+            <li>Mobile-first layout with zero external frameworks</li>
+            <li>Interactive project filtering and one-click email copy</li>
+          </ul>
+          <div class="tag-list">
+            <span class="tag">HTML5</span>
+            <span class="tag">CSS3</span>
+            <span class="tag">JavaScript</span>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Education Section -->
+    <section id="education" class="section container">
+      <div class="section-header">
+        <span class="section-tag">04 // EDUCATION</span>
+        <h2>Academic Background</h2>
+      </div>
+
+      <div class="timeline">
+        <div class="card timeline-item">
+          <div class="timeline-meta">
+            <span class="timeline-date">2026 &ndash; 2030 (Expected)</span>
+            <span class="timeline-status">1st Year</span>
+          </div>
+          <h3>B.Tech in Computer Science &amp; Engineering (AI &amp; ML)</h3>
+          <p class="timeline-org">Keshav Memorial Institute of Technology (KMIT)</p>
+          <p class="timeline-desc">
+            Relevant Coursework: Programming in C, Engineering Mathematics, Digital Logic, Problem Solving &amp; Computational Thinking.
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- Contact Section -->
+    <section id="contact" class="section container">
+      <div class="card contact-card">
+        <span class="section-tag">05 // CONTACT</span>
+        <h2>Let's Connect</h2>
+        <p>
+          I'm always excited to connect with fellow students, seniors, mentors, or anyone working on cool tech and AI projects.
+        </p>
+
+        <div class="contact-actions">
+          <a href="mailto:anirudhparsi2810@gmail.com" class="btn btn-primary">Send Email</a>
+          <button class="btn btn-secondary" id="copyEmailBtn" data-email="anirudhparsi2810@gmail.com">
+            Copy Email Address
+          </button>
+        </div>
+        <p class="copy-feedback" id="copyFeedback" role="status" aria-live="polite"></p>
+
+        <div class="social-row">
+          <a href="https://github.com/Satya-8209" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <span>&bull;</span>
+          <a href="https://www.linkedin.com/in/anirudh-parsi-22022640b" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <span>&bull;</span>
+          <a href="resume.pdf" target="_blank" rel="noopener noreferrer">Resume (PDF)</a>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <p>&copy; <span id="year"></span> Anirudh Parsi. Built with HTML, CSS &amp; JS.</p>
+      <a href="#top" class="back-top">Back to top &uarr;</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
